@@ -33,8 +33,8 @@ Aplikasi ini ditujukan untuk digunakan oleh:
 ## Konfigurasi & Instalasi
 
 1. Clone atau download repositori ini.
-2. Simpan folder proyek ke dalam `htdocs` (jika menggunakan XAMPP).
-3. Buat database di phpMyAdmin, lalu import file database yang tersedia (`db_inventori.sql`).
+2. Simpan folder proyek ke dalam `htdocs` (jika menggunakan XAMPP v3.3.0 dan).
+3. Buat database di phpMyAdmin v4.8.4, latest stable version: 4.9.11, lalu import file database yang tersedia (`db_inventori.sql`).
 4. Atur konfigurasi database pada file: `application/config/db_inventori.php`.
 5. Jalankan melalui browser dengan mengakses `http://localhost/inventori`.
 
